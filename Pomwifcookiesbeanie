@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Community Support Network</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(rgba(0, 0, 0, 0.85), rgba(0, 0, 0, 0.85)), 
+                        url('https://images.unsplash.com/photo-1516550135131-fe3dcb0bedc7?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80') no-repeat center center fixed;
+            background-size: cover;
+            color: #f0f0f0;
+            line-height: 1.7;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        header {
+            text-align: center;
+            padding: 60px 0;
+            background: rgba(30, 30, 40, 0.6);
+            backdrop-filter: blur(10px);
+            border-radius: 15px;
+            margin-bottom: 50px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+            transition: transform 0.3s ease;
+        }
+
+        header:hover {
+            transform: translateY(-5px);
+        }
+
+        h1 {
+            font-size: 3.5em;
+            color: #ffffff;
+            margin-bottom: 15px;
+            font-weight: 300;
+            letter-spacing: 1px;
+            text-shadow: 0 2px 4px rgba(0,0,0,0.3);
+        }
+
+        .subtitle {
+            font-size: 1.5em;
+            color: #c0c0c0;
+            font-weight: 300;
+            letter-spacing: 0.5px;
+        }
+
+        .section {
+            background: rgba(30, 30, 40, 0.6);
+            backdrop-filter: blur(10px);
+            padding: 40px;
+            margin-bottom: 40px;
+            border-radius: 15px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+            transition: all 0.3s ease;
+        }
+
+        .section:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3);
+        }
+
+        h2 {
+            color: #ffffff;
+            margin-bottom: 30px;
+            font-size: 2.2em;
+            font-weight: 300;
+            border-bottom: 2px solid rgba(192, 192, 192, 0.3);
+            padding-bottom: 15px;
+            letter-spacing: 0.5px;
+        }
+
+        .donation-place {
+            background: rgba(40, 40, 50, 0.7);
+            padding: 25px;
+            margin-bottom: 25px;
+            border-radius: 12px;
+            border-left: 4px solid #c0c0c0;
+            transition: all 0.3s ease;
+            backdrop-filter: blur(5px);
+        }
+
+        .donation-place:hover {
+            background: rgba(50, 50, 60, 0.8);
+            transform: translateX(10px);
+            border-left: 4px solid #ffffff;
+        }
+
+        .donation-place h3 {
+            color: #ffffff;
+            margin-bottom: 15px;
+            font-size: 1.6em;
+            font-weight: 400;
+        }
+
+        .donation-place p {
+            color: #d0d0d0;
+            margin-bottom: 15px;
+            font-size: 1.1em;
+        }
+
+        .donation-place ul {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .donation-place li {
+            padding: 8px 0;
+            color: #e0e0e0;
+            font-size: 1.1em;
+            position: relative;
+            padding-left: 30px;
+        }
+
+        .donation-place li:before {
+            content: "•";
+            color: #c0c0c0;
+            font-size: 1.5em;
+            position: absolute;
+            left: 0;
+            top: 0;
+        }
+
+        .contact {
+            text-align: center;
+            padding: 50px;
+            background: rgba(30, 30, 40, 0.6);
+            backdrop-filter: blur(10px);
+            border-radius: 15px;
+            margin-top: 40px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+        }
+
+        .contact h2 {
+            border-bottom: none;
+            margin-bottom: 25px;
+        }
+
+        .email {
+            font-size: 1.4em;
+            color: #ffffff;
+            text-decoration: none;
+            display: inline-block;
+            padding: 12px 30px;
+            background: rgba(60, 60, 70, 0.7);
+            border-radius: 50px;
+            border: 1px solid rgba(192, 192, 192, 0.5);
+            transition: all 0.3s ease;
+            letter-spacing: 0.5px;
+            backdrop-filter: blur(5px);
+        }
+
+        .email:hover {
+            background: rgba(80, 80, 90, 0.8);
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+            border: 1px solid rgba(255, 255, 255, 0.7);
+        }
+
+        .mission {
+            font-size: 1.25em;
+            line-height: 1.9;
+            color: #e0e0e0;
+            text-align: center;
+            padding: 40px;
+            background: rgba(30, 30, 40, 0.6);
+            backdrop-filter: blur(10px);
+            border-radius: 15px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+            margin-bottom: 40px;
+        }
+
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2.5em;
+            }
+            
+            .subtitle {
+                font-size: 1.2em;
+            }
+            
+            .section {
+                padding: 25px;
+            }
+            
+            .donation-place {
+                padding: 20px;
+            }
+            
+            header, .section, .contact, .mission {
+                backdrop-filter: blur(5px);
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Community Support Network</h1>
+            <p class="subtitle">Working Together to Help Those in Need</p>
+        </header>
+
+        <div class="mission">
+            <p>We are dedicated to supporting our community by partnering with local organizations to provide essential services to those experiencing homelessness and food insecurity. Through collaboration with churches, food banks, and auto care services, we strive to make a meaningful difference in people's lives.</p>
+        </div>
+
+        <div class="section">
+            <h2>Donation Centers We Work With</h2>
+            
+            <div class="donation-place">
+                <h3>Churches United for the Homeless - Food Distribution Center</h3>
+                <p>Meal service organization dedicated to fighting hunger in our community.</p>
+                <ul>
+                    <li>Accepting food donations</li>
+                    <li>Accepting new volunteers</li>
+                    <li>Providing meal services to those in need</li>
+                </ul>
+                <p><a href="https://share.google/aTHOJGWCJHpCeZWfj" style="color: #c0c0c0;">More information →</a></p>
+            </div>
+
+            <div class="donation-place">
+                <h3>Neo - Street Outreach Program</h3>
+                <p>Direct support for people living on the streets, providing essential resources and assistance.</p>
+                <ul>
+                    <li>Street outreach services</li>
+                    <li>Connecting individuals with resources</li>
+                    <li>Emergency assistance</li>
+                </ul>
+            </div>
+
+            <div class="donation-place">
+                <h3>Local Food Banks</h3>
+                <p>Partnering with various food banks throughout the community to distribute food to those in need.</p>
+                <ul>
+                    <li>Food collection and distribution</li>
+                    <li>Emergency food assistance</li>
+                    <li>Community food drives</li>
+                </ul>
+            </div>
+
+            <div class="donation-place">
+                <h3>Fix It Forward Auto Care</h3>
+                <p>Providing car repair services in Fargo, West Fargo & Moorhead areas to help individuals maintain transportation for work and essential needs.</p>
+                <ul>
+                    <li>Affordable auto repair services</li>
+                    <li>Serving Fargo, West Fargo & Moorhead</li>
+                    <li>Helping maintain transportation for employment</li>
+                </ul>
+                <p><a href="https://share.google/S8xfFaZVEBYPHkfQX" style="color: #c0c0c0;">More information →</a></p>
+            </div>
+        </div>
+
+        <div class="contact">
+            <h2>Get in Touch</h2>
+            <p>For more information about our services or how you can help:</p>
+            <a href="mailto:nmaxx446@gmail.com" class="email">nmaxx446@gmail.com</a>
+        </div>
+    </div>
+</body>
+</html>
